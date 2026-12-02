@@ -1,0 +1,12 @@
+# All labels will be created under this parent, e.g. "AI/Work"
+label_prefix: AI
+limit: 5
+categories:
+  - name: Work
+    description: Emails about my job, meetings, and colleagues
+  - name: Bills
+    description: Invoices, receipts, and payment reminders
+  - name: Newsletters
+    description: Mailing lists and subscriptions
+  - name: Other
+    description: Anything that doesn't fit the other categories

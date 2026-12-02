@@ -1,0 +1,8 @@
+# Secrets
+.env
+token.json
+credentials.json
+
+# Python
+__pycache__/
+*.pyc
